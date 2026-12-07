@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Registration - Register</title>
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="screen">
+  <div class="header"><div class="inter-bold-20">EventHub</div></div>
+  <div class="container">
+    <div class="inter-bold-36">Register</div>
+    <div class="inter-regular-16">Fill in your details to book your seat.</div>
+    <form class="form" action="success.html">
+      <div class="field"><label for="name">Full name</label><input id="name" type="text" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required pattern="[0-9+\s-]{10,15}"></div>
+      <div class="field"><label for="tickets">Tickets</label>
+        <select id="tickets"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      </div>
+      <div class="btn-row">
+        <button class="btn" type="submit"><span class="inter-semibold-16">Register</span></button>
+        <a class="btn btn-outline" href="index.html"><span class="inter-semibold-16">Back</span></a>
+      </div>
+    </form>
+  </div>
+</div>
+</body>
+</html>

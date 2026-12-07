@@ -1,0 +1,6 @@
+/* globals.css - reset (Anima style) */
+html, body { margin: 0; padding: 0; }
+* { box-sizing: border-box; }
+a { text-decoration: none; color: inherit; }
+button { border: 0; cursor: pointer; font-family: inherit; }
+input, select { font-family: inherit; }

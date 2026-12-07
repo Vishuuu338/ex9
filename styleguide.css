@@ -1,0 +1,14 @@
+/* styleguide.css - Figma styles exported as variables */
+:root {
+  --primary: #4f46e5;
+  --white: #ffffff;
+  --text: #1f2430;
+  --gray: #6b7280;
+  --border: #d9dce5;
+  --background: #f5f6fa;
+  --font-family-inter: "Inter", Arial, sans-serif;
+}
+.inter-bold-36 { font-family: var(--font-family-inter); font-weight: 700; font-size: 36px; color: var(--text); }
+.inter-bold-20 { font-family: var(--font-family-inter); font-weight: 700; font-size: 20px; color: var(--text); }
+.inter-regular-16 { font-family: var(--font-family-inter); font-weight: 400; font-size: 16px; color: var(--gray); }
+.inter-semibold-16 { font-family: var(--font-family-inter); font-weight: 600; font-size: 16px; color: var(--white); }

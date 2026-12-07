@@ -1,38 +1,69 @@
-# Figma
-Ex08 Event Registration Web Application
-Date:
-AIM:
-To design, develop and deploy a web application for event registration using Figma UI tool.
+# Ex08 – Event Registration Web Application
 
-UI DESIGN TOOL:
-Figma
+---
 
-DESIGN STEPS:
-Step 1:
-Use frames to represent screens or sections.
+## AIM
 
-Step 2:
+To design, develop and deploy a web application for event registration using the Figma UI tool.
+
+---
+
+## UI DESIGN TOOL
+
+| Tool | Purpose |
+|------|---------|
+| **Figma** | Designing the screens and linking them with prototype interactions |
+| **Anima plugin** | Generating HTML and CSS code from the selected frames |
+
+---
+
+## DESIGN STEPS
+
+### Step 1: Create frames
+Use frames to represent screens or sections (Home, Register, Success).
+
+### Step 2: Add layout grids
 Add column grids for consistent spacing and alignment.
 
-Step 3:
-Insert shapes, text, buttons, and icons.
+### Step 3: Insert elements
+Insert shapes, text, buttons and icons.
 
-Step 4:
-Use Auto Layout for flexible, responsive design.
+### Step 4: Use Auto Layout
+Use Auto Layout for a flexible, responsive design.
 
-Step 5:
-Define color, text, and effect styles globally for consistency.
+### Step 5: Define global styles
+Define color, text and effect styles globally for consistency.
 
-Step 6:
+### Step 6: Organize layers
 Name layers logically and group related elements.
 
-Step 6:
-Link frames to show navigation or interactions.
+### Step 7: Link frames
+Link frames to show navigation and interactions.
 
-Step 7:
-Select the specific frame while generating code using Anima plugin.
+### Step 8: Generate code
+Select the specific frame and generate code using the Anima plugin.
 
-CODE:
-OUTPUT:
-RESULT:
-The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
+---
+
+## CODE
+
+The exported project contains:
+
+- `index.html` – Home page
+- `register.html` – Registration form
+- `success.html` – Confirmation page
+- `style.css`, `styleguide.css`, `globals.css` – Styles
+
+---
+
+## OUTPUT
+
+| Home Page | Register Page | Success Page |
+|-----------|---------------|--------------|
+| *(screenshot)* | *(screenshot)* | *(screenshot)* |
+
+---
+
+## RESULT
+
+The program to design, develop and deploy a web application for event registration using the Figma UI tool is completed successfully.
