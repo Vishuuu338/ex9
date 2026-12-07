@@ -60,7 +60,7 @@ The exported project contains:
 
 | Home Page | Register Page | Success Page |
 |-----------|---------------|--------------|
-| *(screenshot)* | *(screenshot)* | *(screenshot)* |
+| <img width="1417" height="841" alt="image" src="https://github.com/user-attachments/assets/ed35337e-3f36-423f-b49c-03992a1e702e" /> | <img width="1343" height="818" alt="image" src="https://github.com/user-attachments/assets/6885a0a1-e2c2-430f-8642-8232a8b572c4" /> | <img width="1322" height="787" alt="image" src="https://github.com/user-attachments/assets/22f2f98c-ba88-4752-8d06-8b293bba12ad" />|
 
 ---
 
